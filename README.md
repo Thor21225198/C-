@@ -1,2 +1,0 @@
-# C-
-Basic c++problem 
